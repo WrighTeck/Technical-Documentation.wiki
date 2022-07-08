@@ -5,10 +5,14 @@ If you do not have **TestNG for Eclipse** installed on Version: 2022-06 (4.24.0)
 To install **TestNG for Eclipse**, go to the Help menu in Eclipse and then select Eclipse Marketplace. You will need to search for testNG in the Search field. Follow the instructions to install.
 
 ***
-
 Be careful when importing packages in java files. Eclipse will auto-complete, so pay attention when importing files manually. You don't want to include unwanted files in your java file.
+***
+If you get a **[TestNG] No tests found. Nothing was run** error in the console, this means that the @Test command is missing from the java file. You will need to include it at the top of the test function, similar to the following function below.
+> ` @Test
+>  public void navigateToAURL() { 
+>  // navigate to the website
+> 	 driver.get("http://demo-store.seleniumacademy.com/");
+> `
 
-
-
-
+***
 `Gundecha, Unmesh; Cocchiaro, Carl. Learn Selenium: Build data-driven test frameworks for mobile and web applications with Selenium Web Driver 3 (p. 13). Packt Publishing. Kindle Edition.`
