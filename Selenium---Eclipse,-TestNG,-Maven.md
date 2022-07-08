@@ -6,6 +6,8 @@ To install **TestNG for Eclipse**, go to the Help menu in Eclipse and then selec
 
 ***
 
+Be careful when importing packages in java files. Eclipse will auto-complete, so pay attention when importing files manually. You don't want to include unwanted files in your java file.
+
 
 
 
