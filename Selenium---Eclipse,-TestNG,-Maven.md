@@ -7,12 +7,24 @@ To install **TestNG for Eclipse**, go to the Help menu in Eclipse and then selec
 ***
 Be careful when importing packages in java files. Eclipse will auto-complete, so pay attention when importing files manually. You don't want to include unwanted files in your java file.
 ***
-If you get a **[TestNG] No tests found. Nothing was run** error in the console, this means that the @Test command is missing from the java file. You will need to include it at the top of the test function, similar to the following function below.
+If you get a "**[TestNG] No tests found. Nothing was run**" error in the console, this means that the @Test command is missing from the java file. You will need to include it at the top of the test function, similar to the following function below.
 > ` @Test
 >  public void navigateToAURL() { 
 >  // navigate to the website
 > 	 driver.get("http://demo-store.seleniumacademy.com/");
 > `
+***
+In Eclipse, it is possible that when you copy the chromedriver into the "/src/test/resources" folder, it will not be executable. You will need to make the file executable from the terminal. 
+1. Go to Finder and access the location of chromedriver within the "/src/test/resources" folder
+2. Open Terminal alongside the chromedriver location (Finder)
+3. In Terminal enter chmod +x (drag chromedriver from the location into terminal) and then press enter.
+The terminal command will look similar to the following
+> chmod +x /Users/user/eclipse-workspace/chapter1/src/test/resources/drivers/chromedrive
+ 
+***
+~~~~
 
 ***
+
 `Gundecha, Unmesh; Cocchiaro, Carl. Learn Selenium: Build data-driven test frameworks for mobile and web applications with Selenium Web Driver 3 (p. 13). Packt Publishing. Kindle Edition.`
+***
