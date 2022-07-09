@@ -14,17 +14,14 @@ If you get a "**[TestNG] No tests found. Nothing was run**" error in the console
 > 	 driver.get("http://demo-store.seleniumacademy.com/");
 > `
 ***
-In Eclipse, it is possible that when you copy the chromedriver into the "/src/test/resources" folder, it will not be executable. You will need to make the file executable from the terminal(MacOS). 
-1. Go to Finder and access the location of chromedriver within the "/src/test/resources" folder
+In Eclipse, it is possible that when you copy the chromedriver file into the "/src/test/resources" folder, it will not be executable. You will need to make the file executable from the terminal(MacOS). 
+1. Go to Finder and access the location of chromedriver file within the "/src/test/resources" folder
 2. Open Terminal alongside the chromedriver location (Finder)
-3. In Terminal enter chmod +x (drag chromedriver from the location into terminal) and then press enter.
-The terminal command will look similar to the following
-> chmod +x /Users/user/eclipse-workspace/chapter1/src/test/resources/drivers/chromedrive
- 
+3. In Terminal enter chmod +x (drag chromedriver file from the location into terminal) and then press enter.
+The terminal command for making chromedriver an executable file will look similar to the following:-
+> chmod +x /Users/user/eclipse-workspace/chapter1/src/test/resources/drivers/chromedriver
 ***
 ~~~~
-
-***
 
 `Gundecha, Unmesh; Cocchiaro, Carl. Learn Selenium: Build data-driven test frameworks for mobile and web applications with Selenium Web Driver 3 (p. 13). Packt Publishing. Kindle Edition.`
 ***
