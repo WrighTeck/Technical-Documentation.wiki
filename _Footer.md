@@ -1,1 +1,1 @@
-Welcome to the Selenium Help page for Wright Teck
+Welcome to the Technical Documentation Help page for Wright Teck
