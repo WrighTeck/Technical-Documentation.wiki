@@ -1,5 +1,3 @@
-# Welcome to the Selenium wiki!
+# Welcome to the Technical Documentation wiki!
 
-This page provides helpful tips for troubleshooting Selenium in IntelliJ and Eclipse.
 
-**HAPPY TESTING!!!!**
